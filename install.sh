@@ -2,10 +2,11 @@
 set -euo pipefail
 
 VERSION="0.2.0"
-BUILD="286"
-APP_NAME="Bubbo 0.2.0.app"
+BUILD="287"
+APP_NAME="Bubbo.app"
+LEGACY_APP_NAME="Bubbo 0.2.0.app"
 ZIP_URL="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-${VERSION}-${BUILD}/Bubbo-${VERSION}-build${BUILD}-arm64.zip"
-EXPECTED_SHA256="2e434e240eec83c594d9b234f333d96635c8fee063ed6af2c90f69055f8ab748"
+EXPECTED_SHA256="a8086c58dd1d4a1daafa935eb036f8ea1f138132b65aed30a2cc4b14ee118b5d"
 TRACK_URL="https://bubbo-cms.pages.dev/api/track"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then
@@ -73,7 +74,9 @@ fi
 
 printf '==> Installing %s to /Applications...\n' "$APP_NAME"
 INSTALL_STEP="extract"
-rm -rf "/Applications/$APP_NAME"
+osascript -e 'tell application id "local.bubblechat.native" to quit' >/dev/null 2>&1 || true
+sleep 0.5
+rm -rf "/Applications/$APP_NAME" "/Applications/$LEGACY_APP_NAME"
 ditto -x -k "$ZIP_PATH" /Applications
 xattr -dr com.apple.quarantine "/Applications/$APP_NAME" 2>/dev/null || true
 

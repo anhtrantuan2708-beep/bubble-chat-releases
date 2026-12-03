@@ -1,2 +1,2 @@
-eab0ab109c745c7e8ad5f63ed761f591d2cf3ef435f36764a34a422bbd1e726f  Bubbo-0.2.0-build286-arm64.dmg
-2e434e240eec83c594d9b234f333d96635c8fee063ed6af2c90f69055f8ab748  Bubbo-0.2.0-build286-arm64.zip
+e5a6d184a1e9b2f839dfa81af10ccecf7924a8cfa99ed5fd3cbf756f5a8ab038  Bubbo-0.2.0-build287-arm64.dmg
+a8086c58dd1d4a1daafa935eb036f8ea1f138132b65aed30a2cc4b14ee118b5d  Bubbo-0.2.0-build287-arm64.zip
