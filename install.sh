@@ -2,11 +2,11 @@
 set -euo pipefail
 
 VERSION="0.2.0"
-BUILD="287"
+BUILD="288"
 APP_NAME="Bubbo.app"
 LEGACY_APP_NAME="Bubbo 0.2.0.app"
 ZIP_URL="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-${VERSION}-${BUILD}/Bubbo-${VERSION}-build${BUILD}-arm64.zip"
-EXPECTED_SHA256="a8086c58dd1d4a1daafa935eb036f8ea1f138132b65aed30a2cc4b14ee118b5d"
+EXPECTED_SHA256="91af67106a155664d686fb6d905c549ac7d8ee7aa5360de58694b775a8911bed"
 TRACK_URL="https://bubbo-cms.pages.dev/api/track"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then

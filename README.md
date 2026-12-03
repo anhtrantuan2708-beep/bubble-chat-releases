@@ -5,7 +5,7 @@ The product's development repository is private.
 
 ## Quick Install (1-Line Terminal Command — Recommended)
 
-Install **Bubbo 0.2.0 (build 287)** directly into `/Applications` with automatic SHA-256 & code-signature verification (no Gatekeeper prompt on first launch):
+Install **Bubbo 0.2.0 (build 288)** directly into `/Applications` with automatic SHA-256 & code-signature verification (no Gatekeeper prompt on first launch):
 
 ```bash
 curl -fsSL https://bubbochat.pages.dev/install.sh | bash
@@ -15,13 +15,13 @@ curl -fsSL https://bubbochat.pages.dev/install.sh | bash
 
 ## Manual Download (DMG / ZIP)
 
-Current app: **Bubbo 0.2.0, build 287**.
+Current app: **Bubbo 0.2.0, build 288**.
 
-Build 287 streamlines the app identity to `Bubbo.app` and cuts installed disk footprint by ~45% (with automatic 7-day idle Login Helper pruning and one-click Storage cleanup), upgrades child-bubble message preview into an integrated 3-layer Mini-Chat Viewport inside the native right-click menu (removing sticky hover tooltips), adds lively mascot physics (edge-push wall squish with haptics, 360° orbit-scroll eye tracking, drag recoil, and the interactive 3-reel visor slot machine with gold 777 jackpot celebration & fresh audio), and fixes the pasted-image crop sheet (removing the ghost titlebar gap and adding dual-contrast handles + rule-of-thirds grid for white screenshots).
+Build 288 adds a 3-tier Bubble Size preset (**Small 40pt**, **Medium 44pt default**, **Large 48pt**) in **Settings → Bubbles** together with screen-aware compact default window sizes for Settings, Chat, and Quick Switcher on 13"/14" MacBook displays (still freely resizable), adds in-app bug & feedback reporting in Settings (with optional compressed screenshot and toggleable safe diagnostics), improves Safari-only Mac extension onboarding with a direct switch to in-app sign-in, and adds automatic first-connect paced sync for pinned Zalo conversations and recent groups (plus a manual sync button in the Zalo menu).
 
-[Download the macOS installer (DMG)](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-287/Bubbo-0.2.0-build287-arm64.dmg)
+[Download the macOS installer (DMG)](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-288/Bubbo-0.2.0-build288-arm64.dmg)
 
-Open the DMG and drag **Bubbo** to Applications. Quit any existing copy of Bubble Chat or Bubbo before replacing it (you may remove any older `Bubbo 0.2.0.app` from `/Applications`). The [release page](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/tag/local-alpha-0.2.0-287) also provides a ZIP and SHA256 checksums.
+Open the DMG and drag **Bubbo** to Applications. Quit any existing copy of Bubble Chat or Bubbo before replacing it (you may remove any older `Bubbo 0.2.0.app` from `/Applications`). The [release page](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/tag/local-alpha-0.2.0-288) also provides a ZIP and SHA256 checksums.
 
 The Facebook/Instagram sign-in browser is downloaded automatically on demand with SHA-256 and code-signature verification when connecting Meta networks. Existing local account data, conversations, drafts, and settings (`local.bubblechat.native`) are preserved across the upgrade.
 
