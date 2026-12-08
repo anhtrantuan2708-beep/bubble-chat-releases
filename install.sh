@@ -2,11 +2,11 @@
 set -euo pipefail
 
 VERSION="0.2.0"
-BUILD="289"
+BUILD="290"
 APP_NAME="Bubbo.app"
 LEGACY_APP_NAME="Bubbo 0.2.0.app"
 ZIP_URL="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-${VERSION}-${BUILD}/Bubbo-${VERSION}-build${BUILD}-arm64.zip"
-EXPECTED_SHA256="795572994c437a89f0e9195eb8bfdfe6260b2d24d031eeb2bc708f2aee9649f5"
+EXPECTED_SHA256="4bd3e75a46a9c4e7abf582ad9b4278c48f605d678d783de3a7a03bdd6a974281"
 TRACK_URL="https://bubbo-cms.pages.dev/api/track"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then
@@ -78,6 +78,7 @@ osascript -e 'tell application id "local.bubblechat.native" to quit' >/dev/null 
 sleep 0.5
 rm -rf "/Applications/$APP_NAME" "/Applications/$LEGACY_APP_NAME"
 ditto -x -k "$ZIP_PATH" /Applications
+chmod -R u+w "/Applications/$APP_NAME" 2>/dev/null || true
 xattr -dr com.apple.quarantine "/Applications/$APP_NAME" 2>/dev/null || true
 
 INSTALL_DONE=1
