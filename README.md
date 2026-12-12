@@ -5,7 +5,7 @@ The product's development repository is private.
 
 ## Quick Install (1-Line Terminal Command — Recommended)
 
-Install **Bubbo 0.2.0 (build 290)** directly into `/Applications` with automatic SHA-256 & code-signature verification (no Gatekeeper prompt on first launch):
+Install **Bubbo 0.2.0 (build 291)** directly into `/Applications` with automatic SHA-256 & code-signature verification (no Gatekeeper prompt on first launch):
 
 ```bash
 curl -fsSL https://bubbochat.pages.dev/install.sh | bash
@@ -19,9 +19,9 @@ Current app: **Bubbo 0.2.0, build 289**.
 
 Build 289 introduces a Per-Sender Stacked Notification Deck with a continuous 120Hz Breathing-Sheet morph, anti-auto-expand and intentional `220ms` hover guards, Stealth Glass privacy protection (Auto-Stealth Radar, on-device OTP masking with 1-click Copy OTP, and optional Camouflage Mode), a clean Option C Right-Click Mini-Chat Preview, a pure borderless Bubbo Menu Bar icon, a fix for macOS Focus `"while UI locked"` false-muting plus Sleep/Wake mascot voices, the ability to open bubbles and chat freely while notifications are snoozed alongside a bottom Wake & Adjust dock, and a new 120Hz Top-Center Quick Action Dock (`Unread · Search · Read all · Stealth · No share`).
 
-[Download the macOS installer (DMG)](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-290/Bubbo-0.2.0-build290-arm64.dmg)
+[Download the macOS installer (DMG)](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-291/Bubbo-0.2.0-build291-arm64.dmg)
 
-Open the DMG and drag **Bubbo** to Applications. Quit any existing copy of Bubble Chat or Bubbo before replacing it (you may remove any older `Bubbo 0.2.0.app` from `/Applications`). The [release page](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/tag/local-alpha-0.2.0-290) also provides a ZIP and SHA256 checksums.
+Open the DMG and drag **Bubbo** to Applications. Quit any existing copy of Bubble Chat or Bubbo before replacing it (you may remove any older `Bubbo 0.2.0.app` from `/Applications`). The [release page](https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/tag/local-alpha-0.2.0-291) also provides a ZIP and SHA256 checksums.
 
 The Facebook/Instagram sign-in browser is downloaded automatically on demand with SHA-256 and code-signature verification when connecting Meta networks. Existing local account data, conversations, drafts, and settings (`local.bubblechat.native`) are preserved across the upgrade.
 

@@ -7,6 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Bubbo 0.2.0</title>
         <item>
             <title>0.2.0</title>
+            <pubDate>Sat, 12 Dec 2026 13:00:49 +0700</pubDate>
+            <sparkle:version>291</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-291/Bubbo-0.2.0-build291-arm64.zip" length="170378281" type="application/octet-stream" sparkle:edSignature="NjXISjwcuKN6HGFyD3dQO+fWYhxfqoCQUFLy0qJv9phgorIJ/FMp9NxQ3eVehpm1FiMSYvu9Ms9/+1TqBHh0BA=="/>
+        </item>
+        <item>
+            <title>0.2.0</title>
             <pubDate>Tue, 08 Dec 2026 16:52:15 +0700</pubDate>
             <sparkle:version>290</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
@@ -23,18 +32,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-289/Bubbo-0.2.0-build289-arm64.zip" length="169779627" type="application/octet-stream" sparkle:edSignature="CmacbmgNT5+4UkgNyw2hH60uD+eK1d4yXDQ9HstAbsxZlFMyMO6ahGvLMaMjs+4hNK6RxEbf1fbuUclv/lV5Cg=="/>
         </item>
-        <item>
-            <title>0.2.0</title>
-            <pubDate>Thu, 03 Dec 2026 12:33:08 +0000</pubDate>
-            <sparkle:version>288</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-288/Bubbo-0.2.0-build288-arm64.zip" length="168205860" type="application/octet-stream" sparkle:edSignature="CzGdfYoYkdc4PEM+LAOt4+C/Ffws+uMLfwmMUXmftVQmNeC3NaVCIma9fVJeI+42qk7BzQhcWRStvrwwN9vXBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: s8SrK+m52/dSnGWY4uWQqYScgh5fHEF9hdKYu9RYTznYjedJzM94CUoJp/A+uu+fkhwQ+zAAPXnDjbMKsovQBw==
+edSignature: na8hRjgsnTnUH6gSNjJJS4+qJgL5Rv+rFdL1nlvDa9qCWQQd0ds3Qv2zMug6tYRJdMWev3XNAuCq7c1qQnerDg==
 length: 2640
 -->
