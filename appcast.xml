@@ -5,6 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Bubbo 0.2.0</title>
     <item>
       <title>0.2.0</title>
+      <pubDate>Wed, 16 Dec 2026 15:10:31 +0700</pubDate>
+      <sparkle:version>293</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-293/Bubbo-0.2.0-build293-arm64.zip" length="170806726" type="application/octet-stream" sparkle:edSignature="B4/IZNWEmWGuW2tXRKpIsMHJJ5kehL2cZ0mqNT+gI5eCTRc5dHaKLcPXPihDGVPY4lGEnCFdCKq3pdihBVm7CQ=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-293/Bubbo293-292.delta" sparkle:deltaFrom="292" length="1333086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977824" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZHvAapsiYLvw8IDjrDCMjHajS8f3/ky6KA0vJSv0qavHZI43lIWCxM53z7kxRgeYrIZpyRw3epbBxu7VNN2TAg=="></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
+      <title>0.2.0</title>
       <pubDate>Tue, 15 Dec 2026 17:48:01 +0700</pubDate>
       <sparkle:version>292</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
@@ -24,17 +36,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-291/Bubbo-0.2.0-build291-arm64.zip" length="170378281" type="application/octet-stream" sparkle:edSignature="NjXISjwcuKN6HGFyD3dQO+fWYhxfqoCQUFLy0qJv9phgorIJ/FMp9NxQ3eVehpm1FiMSYvu9Ms9/+1TqBHh0BA=="></enclosure>
     </item>
-    <item>
-      <title>0.2.0</title>
-      <pubDate>Tue, 08 Dec 2026 16:52:15 +0700</pubDate>
-      <sparkle:version>290</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-290/Bubbo-0.2.0-build290-arm64.zip" length="170479811" type="application/octet-stream" sparkle:edSignature="Bp8tVspR/n00LsGBejR4ImjBf1mZnpz+3OkJYPK9aRA102FoxP++WvYS2BHuEzUjEMdJOW96xIEsC4Id8LVDDA=="></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: g9nJqbGw2WK+AIKzS05bPvDT1DQ5A3iTZD1CeEAio0Gz/r5yJUlHQD40G8Yok0CgkaDiuu9HCduRdV/Md1HVCw==
-length: 3021
+edSignature: uO34UdJ4G9fa/7BkDZjlz1STAj7bZ9wos58lhCA7kZlIYuqdyHWp8SzkPb34b+AT5YErcYXr/2h5G1VG3aDPBg==
+length: 3513
 -->
