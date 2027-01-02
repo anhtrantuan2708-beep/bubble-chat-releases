@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="0.2.0"
-BUILD="295"
+VERSION="1.0.0-beta"
+BUILD="296"
 APP_NAME="Bubbo.app"
 LEGACY_APP_NAME="Bubbo 0.2.0.app"
 ZIP_URL="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-${VERSION}-${BUILD}/Bubbo-${VERSION}-build${BUILD}-arm64.zip"
-EXPECTED_SHA256="fa6b231f508e2f93f34b706b029badaace91110236d9d32eca22bafd6f59ba6d"
+EXPECTED_SHA256="160c72a096e9cfa89d9c6f68f8243e6c2d91f2829713091fde96ac1868876587"
 TRACK_URL="https://bubbo-cms.pages.dev/api/track"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then

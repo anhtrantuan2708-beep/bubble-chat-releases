@@ -4,6 +4,57 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Bubbo 0.2.0</title>
     <item>
+      <title>1.0.0-beta</title>
+      <pubDate>Sat, 02 Jan 2027 18:47:41 +0700</pubDate>
+      <sparkle:version>296</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>&lt;h2&gt;Bubbo 1.0.0-beta&lt;/h2&gt;
+&lt;p&gt;Mọi cuộc trò chuyện về chung một nơi với danh sách chat kéo mở, gửi ảnh lớn nhanh hơn và chuyển động mượt mà hơn trên máy Mac của bạn.&lt;/p&gt;
+&lt;h3&gt;✨ Tính năng mới&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mười mạng chat, một cửa sổ&lt;/strong&gt;&lt;br&gt;Messenger, Zalo, Telegram, WhatsApp, Instagram, Slack, Discord, LINE, Threads và Teams. Bubbo kết nối ngay trên máy Mac của bạn.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Danh sách chat kéo mở ngay bên cạnh&lt;/strong&gt;&lt;br&gt;Kéo cạnh cửa sổ hoặc bấm ⌘\ để mở danh sách chat, tìm nhanh, ghim đoạn chat quan trọng và lọc tin chưa đọc.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chuyển tiếp sang bất kỳ đâu&lt;/strong&gt;&lt;br&gt;Gửi lại tin nhắn, ảnh, video và tệp sang đoạn chat khác, kể cả khác mạng. Không cần tải về rồi gửi lại.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;⚡ Cải thiện&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Gửi ảnh lớn nhanh, xem chùm ảnh gọn&lt;/strong&gt;&lt;br&gt;Ảnh chụp màn hình và ảnh iPhone lớn tự tối ưu khi gửi để không bị lỗi dung lượng; bấm vào chùm ảnh để phóng to hoặc lật ảnh mượt mà.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tải ảnh ổn định và chuyển động mượt hơn&lt;/strong&gt;&lt;br&gt;Khắc phục lỗi không tải được ảnh trên Messenger sau khi mở lại app, tăng tốc mở danh sách chat và làm mượt mắt Bubbo khi kéo cùng bóng đổ theo kích cỡ.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Xem có gì mới ngay trong Bubbo&lt;/strong&gt;&lt;br&gt;Sau mỗi lần cập nhật, Bubbo tóm tắt thay đổi cho bạn một lần. Muốn xem lại, mở Cài đặt → Chung.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;🛡️ Bảo mật &amp;amp; sửa lỗi&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mở tệp đính kèm an tâm hơn&lt;/strong&gt;&lt;br&gt;Tệp tải về được đánh dấu để macOS kiểm tra trước khi mở. Bubbo cũng chặn các loại tệp nguy hiểm.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kết nối trên máy kín hơn&lt;/strong&gt;&lt;br&gt;Kết nối nội bộ của Bubbo được tách riêng, và mã phiên tự động được thay mới.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2&gt;Bubbo 1.0.0-beta&lt;/h2&gt;
+&lt;p&gt;All your chats in one place with a slide-out chat list, faster large photos, and smoother motion on your Mac.&lt;/p&gt;
+&lt;h3&gt;✨ New&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ten chat networks, one window&lt;/strong&gt;&lt;br&gt;Messenger, Zalo, Telegram, WhatsApp, Instagram, Slack, Discord, LINE, Threads and Teams. Bubbo connects right on your Mac.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Slide-out chat list&lt;/strong&gt;&lt;br&gt;Drag the window edge or press ⌘\ to open your chat list, search conversations, pin favorites and filter unread chats.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Forward anywhere&lt;/strong&gt;&lt;br&gt;Send messages, photos, videos and files to another chat, even on a different network. No need to download them first.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;⚡ Improved&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Faster large photos and cleaner photo stacks&lt;/strong&gt;&lt;br&gt;Large screenshots and iPhone photos optimize automatically on send without size errors; click a photo stack to zoom or flip smoothly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reliable photo loading and smoother motion&lt;/strong&gt;&lt;br&gt;Fixed Messenger photos failing to load after restarting the app, sped up opening the chat list, and smoothed Bubbo’s eyes while dragging plus size-matched shadows.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;See what’s new inside Bubbo&lt;/strong&gt;&lt;br&gt;After each update, Bubbo shows you a short summary once. Find it again in Settings → General.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;🛡️ Security &amp;amp; fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Safer attachments&lt;/strong&gt;&lt;br&gt;Downloaded files are marked so macOS checks them before opening. Bubbo also blocks dangerous file types.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tighter on-device connections&lt;/strong&gt;&lt;br&gt;Bubbo’s internal connections are kept separate, and session codes are renewed automatically.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-1.0.0-beta-296/Bubbo-1.0.0-beta-build296-arm64.zip" length="189171930" type="application/octet-stream" sparkle:edSignature="kvSh84MbZ6+mEzKfXycoAl/dS9dK7XHgIBpjGzlTB5VG220izyNlPNoiTC9wdMlOJeUyTtf4/gpBIiDRbyVCDw=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-1.0.0-beta-296/Bubbo296-295.delta" sparkle:deltaFrom="295" length="2506974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977824" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="agT+KTvAMhAf5ln4LEvwvjlscMhVFM2XqqGOiCJCs3PFzY6zQJfYZrpTU1OBjAx38wN+aWMc6u6BkvEKEeo+Dg=="></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>0.2.0</title>
       <pubDate>Fri, 01 Jan 2027 03:10:18 +0700</pubDate>
       <sparkle:version>295</sparkle:version>
@@ -27,20 +78,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-294/Bubbo294-293.delta" sparkle:deltaFrom="293" length="3339342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977824" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vj4SDs38r8vgQv0oGAPGTLbwP4ooAD8eDQfDshKqKWAvTLvNtPGHFnX0s5nOqcX0yM+sirN2UDgR90Ohc440Cw=="></enclosure>
       </sparkle:deltas>
     </item>
-    <item>
-      <title>0.2.0</title>
-      <pubDate>Wed, 16 Dec 2026 15:10:31 +0700</pubDate>
-      <sparkle:version>293</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-293/Bubbo-0.2.0-build293-arm64.zip" length="170806726" type="application/octet-stream" sparkle:edSignature="B4/IZNWEmWGuW2tXRKpIsMHJJ5kehL2cZ0mqNT+gI5eCTRc5dHaKLcPXPihDGVPY4lGEnCFdCKq3pdihBVm7CQ=="></enclosure>
-      <sparkle:deltas>
-        <enclosure url="https://github.com/anhtrantuan2708-beep/bubble-chat-releases/releases/download/local-alpha-0.2.0-293/Bubbo293-292.delta" sparkle:deltaFrom="292" length="1333086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977824" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZHvAapsiYLvw8IDjrDCMjHajS8f3/ky6KA0vJSv0qavHZI43lIWCxM53z7kxRgeYrIZpyRw3epbBxu7VNN2TAg=="></enclosure>
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5N0HrpvKJEaUaf+vnzPnaLWgsDlWoKRHoW09XA45iTuWypRwD8qRP/XMFDmHYvihiimzyyJg+PQLDV1Q/H8kBA==
-length: 4006
+edSignature: BtCnYNxQDBEvAOeO7myOTn4Bt2+Gi35q5w7iW5KKzR5oItsxbEdeFMiO8x4MI3HamDGx29sIBhi0slTROuwzAA==
+length: 8500
 -->
